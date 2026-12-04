@@ -1,0 +1,9 @@
+Flask
+Flask-Mail
+gunicorn
+qrcode
+Pillow
+reportlab
+fpdf
+flask_cors
+    

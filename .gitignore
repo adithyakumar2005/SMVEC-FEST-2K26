@@ -1,0 +1,12 @@
+venv/
+__pycache__/
+*.pyc
+.env
+*.db
+database/
+tickets/
+static/uploads/
+temp_qr.png
+static/images/upi_qr.jpg
+static/images/upi_qr_files/
+*.log
